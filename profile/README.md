@@ -1,19 +1,19 @@
 # WooStudio
 
-**Woo** 是一个面向德国大学生的校园平台，目前从 TUM 的课程与校园生活开始。
+**Woo** ist eine Campus-Plattform für Studierende in Deutschland. Wir beginnen mit den Lehrveranstaltungen und dem Campusleben an der TUM.
 
-我们希望把课程信息、课表规划、学习支持和同学之间的交流放在一起，让日常学习更方便。
+Kursinformationen, Stundenplanung, Lernunterstützung und der Austausch unter Studierenden kommen bei uns an einem Ort zusammen, damit der Studienalltag einfacher wird.
 
 **Woo** is a campus platform for university students in Germany, starting with courses and campus life at TUM.
 
 We bring course information, timetable planning, learning support, and student discussions together in one place.
 
-## 访问 Woo · Visit Woo
+## Woo besuchen · Visit Woo
 
 [woo-uni.de](https://woo-uni.de)
 
-## 关于源码 · Source availability
+## Zum Quellcode · Source availability
 
-这个公开页面只用于介绍团队和项目。Woo 的应用源码在私有仓库中维护，仅向获授权的开发者开放；本页面不发布应用代码、网站构建文件或内部配置。
+Diese öffentliche Seite stellt das Team und das Projekt vor. Der Quellcode der Anwendung wird in privaten Repositories gepflegt, auf die nur berechtigte Entwicklerinnen und Entwickler zugreifen können. Anwendungscode, Build-Dateien der Website und interne Konfiguration werden hier nicht veröffentlicht.
 
 This public page introduces the team and the project. Woo's application source is maintained in private repositories accessible only to authorized developers. No application code, website build files, or internal configuration is published here.
